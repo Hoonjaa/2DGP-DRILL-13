@@ -14,10 +14,9 @@ class Ball:
         pass
 
     def draw(self):
-        # sx = self.x - common.court.window_left
-        # sy = self.y - common.court.window_bottom
-        # self.image.draw(sx, sy)
-        pass
+        sx = self.x - common.court.window_left
+        sy = self.y - common.court.window_bottom
+        self.image.draw(sx, sy)
 
     def get_bb(self):
         pass
