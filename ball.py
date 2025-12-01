@@ -22,7 +22,7 @@ class Ball:
     def get_bb(self):
         sx = self.x - common.court.window_left
         sy = self.y - common.court.window_bottom
-        return sx - 20, sy - 20, sx + 20, sy + 20
+        return sx - 12, sy - 12, sx + 12, sy + 12
 
     def handle_collision(self, other, group):
         pass
