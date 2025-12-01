@@ -1,6 +1,8 @@
 from pico2d import *
 import random
 import common
+import game_world
+
 
 class Ball:
     image = None
@@ -24,5 +26,7 @@ class Ball:
         sy = self.y - common.court.window_bottom
         return sx - 12, sy - 12, sx + 12, sy + 12
 
-    def handle_collision(self, other, group):
-        pass
+    def handle_collision(self, group, other):
+        if group == 'boy:ball':
+            print('공과 충돌')
+            game_world.remove_object(self)
