@@ -9,6 +9,7 @@ import common
 
 from boy import Boy
 from court import Court
+from ball import Ball
 
 
 def handle_events():
@@ -29,6 +30,9 @@ def init():
 
     common.boy = Boy()
     game_world.add_object(common.boy, 1)
+
+    balls = [Ball() for i in range(100)]
+    game_world.add_objects(balls, 1)
 
 
 def finish():
