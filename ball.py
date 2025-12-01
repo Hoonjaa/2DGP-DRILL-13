@@ -17,12 +17,12 @@ class Ball:
         sx = self.x - common.court.window_left
         sy = self.y - common.court.window_bottom
         self.image.draw(sx, sy)
+        draw_rectangle(*self.get_bb(), 0, 255, 0)
 
     def get_bb(self):
-        pass
-        # sx = self.x - common.court.window_left
-        # sy = self.y - common.court.window_bottom
-        # return sx - 20, sy - 20, sx + 20, sy + 20
+        sx = self.x - common.court.window_left
+        sy = self.y - common.court.window_bottom
+        return sx - 20, sy - 20, sx + 20, sy + 20
 
     def handle_collision(self, other, group):
         pass
